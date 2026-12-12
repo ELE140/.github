@@ -10,30 +10,30 @@ Printed circuit boards (PCBs) designed in [KiCad](https://www.kicad.org/) for la
 
 | | Board | What it is |
 |---|---|---|
-| <img src="profile/images/lab7-rectifier.jpg" width="150"> | **[Lab 7: AC power rectifier](https://github.com/ELE140/pcb_Lab7-acpower-rectifier)** | Test board for rectifier circuits: bridge rectifier (GBU8G), single diodes, smoothing capacitors, two LM741 op-amps and 3.3 V / negative regulators, with many test points and jumpers to select the circuit. |
+| <img src="https://raw.githubusercontent.com/ELE140/.github/main/profile/images/lab7-rectifier.jpg" width="150"> | **[Lab 7: AC power rectifier](https://github.com/ELE140/pcb_Lab7-acpower-rectifier)** | Test board for rectifier circuits: bridge rectifier (GBU8G), single diodes, smoothing capacitors, two LM741 op-amps and 3.3 V / negative regulators, with many test points and jumpers to select the circuit. |
 
 ### ELE140
 
 | | Board | What it is |
 |---|---|---|
-| <img src="profile/images/nand-shield.jpg" width="150"> | **[NAND shield](https://github.com/ELE140/pcb_NAND-shield)** (rev 1.1) | Shield with two 74HC00 NAND gates, an LED and probe headers for building and measuring logic circuits. |
-| <img src="profile/images/xor-and-shield.jpg" width="150"> | **[AND / XOR shield](https://github.com/ELE140/pcb_XOR-AND-shield)** (rev 1.0) | Shield with a 74HC86 (XOR) and a 74LS08 (AND) with probe headers, for exercises on XOR, AND and adders. |
-| <img src="profile/images/display-shield.jpg" width="150"> | **[Display shield](https://github.com/ELE140/pcb_DISPLAY-shield)** (rev 1.0) | Shield with a 16-pin display socket, a contrast potentiometer and a jumper, for connecting a display to the STM32. |
-| <img src="profile/images/lab8-sync.jpg" width="150"> | **[Lab 8: Synchronisation](https://github.com/ELE140/pcb_lab8_sync)** (rev 1.1) | Generator-to-grid synchronisation exercise: 8 LEDs, 3 buttons (speed up/down, synchronise). |
-| <img src="profile/images/lab8-hlr.jpg" width="150"> | **[Lab 8: CPR trainer (HLR)](https://github.com/ELE140/pcb_lab8_HLR)** (rev 1.1) | Front end for a CPR (HLR) trainer for the medical technology line: compression and breath buttons and LEDs, silkscreen *30 : 2*. |
-| <img src="profile/images/road-crossing.jpg" width="150"> | **[Road crossing shield](https://github.com/ELE140/pcb_project_road_crossing_shield)** (rev 1.0) | Project shield for a road crossing (traffic light) model: 8 LEDs, 5 push buttons and Grove connector models. |
+| <img src="https://raw.githubusercontent.com/ELE140/.github/main/profile/images/nand-shield.jpg" width="150"> | **[NAND shield](https://github.com/ELE140/pcb_NAND-shield)** (rev 1.1) | Shield with two 74HC00 NAND gates, an LED and probe headers for building and measuring logic circuits. |
+| <img src="https://raw.githubusercontent.com/ELE140/.github/main/profile/images/xor-and-shield.jpg" width="150"> | **[AND / XOR shield](https://github.com/ELE140/pcb_XOR-AND-shield)** (rev 1.0) | Shield with a 74HC86 (XOR) and a 74LS08 (AND) with probe headers, for exercises on XOR, AND and adders. |
+| <img src="https://raw.githubusercontent.com/ELE140/.github/main/profile/images/display-shield.jpg" width="150"> | **[Display shield](https://github.com/ELE140/pcb_DISPLAY-shield)** (rev 1.0) | Shield with a 16-pin display socket, a contrast potentiometer and a jumper, for connecting a display to the STM32. |
+| <img src="https://raw.githubusercontent.com/ELE140/.github/main/profile/images/lab8-sync.jpg" width="150"> | **[Lab 8: Synchronisation](https://github.com/ELE140/pcb_lab8_sync)** (rev 1.1) | Generator-to-grid synchronisation exercise: 8 LEDs, 3 buttons (speed up/down, synchronise). |
+| <img src="https://raw.githubusercontent.com/ELE140/.github/main/profile/images/lab8-hlr.jpg" width="150"> | **[Lab 8: CPR trainer (HLR)](https://github.com/ELE140/pcb_lab8_HLR)** (rev 1.1) | Front end for a CPR (HLR) trainer for the medical technology line: compression and breath buttons and LEDs, silkscreen *30 : 2*. |
+| <img src="https://raw.githubusercontent.com/ELE140/.github/main/profile/images/road-crossing.jpg" width="150"> | **[Road crossing shield](https://github.com/ELE140/pcb_project_road_crossing_shield)** (rev 1.0) | Project shield for a road crossing (traffic light) model: 8 LEDs, 5 push buttons and Grove connector models. |
 
 ### ELE340
 
 | | Board | What it is |
 |---|---|---|
-| <img src="profile/images/ele340-loddetest.jpg" width="150"> | **[Soldering practice board](https://github.com/ELE140/pcb_ele340_loddetest)** (rev 1.0) | 69 x 50 mm board with 1206, 0805 and 0603 passives and LEDs and SOD-323, SOT-23, SOT-223 and MSOP-8 parts. Every pad goes to a pin header so each joint can be checked with a multimeter. |
+| <img src="https://raw.githubusercontent.com/ELE140/.github/main/profile/images/ele340-loddetest.jpg" width="150"> | **[Soldering practice board](https://github.com/ELE140/pcb_ele340_loddetest)** (rev 1.0) | 69 x 50 mm board with 1206, 0805 and 0603 passives and LEDs and SOD-323, SOT-23, SOT-223 and MSOP-8 parts. Every pad goes to a pin header so each joint can be checked with a multimeter. |
 
 ### Other
 
 | | Board | What it is |
 |---|---|---|
-| <img src="profile/images/stm32-lego.jpg" width="150"> | **[STM32 LEGO shield](https://github.com/ELE140/PCB_stm32-lego)** (rev 1.0) | Connects LEGO MINDSTORMS EV3 motors and sensors to a Nucleo: one motor port with an LB1948M H-bridge driver, one sensor port (RJ12 jacks). |
+| <img src="https://raw.githubusercontent.com/ELE140/.github/main/profile/images/stm32-lego.jpg" width="150"> | **[STM32 LEGO shield](https://github.com/ELE140/PCB_stm32-lego)** (rev 1.0) | Connects LEGO MINDSTORMS EV3 motors and sensors to a Nucleo: one motor port with an LB1948M H-bridge driver, one sensor port (RJ12 jacks). |
 
 *The images are 3D renders generated by the CI of each repository.*
 
